@@ -5,8 +5,8 @@ details about WordPress theme development, only what is specific to your theme.
 
 Download Beans Starter Theme (for customisation)
 
-Initial commit to 
-[team05 - theme](https://github.com/cp3402-students/cp3402-2022-1-site-team05/wiki/THEME/_edit)
+Initial commit to
+
 
 Push from local folder to github
 https://www.cloudways.com/blog/wordpress-github/#push-from-local-to-github
