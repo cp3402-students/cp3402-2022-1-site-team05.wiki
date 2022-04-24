@@ -2,3 +2,8 @@ theme.md – This page should help a new developer to continue developing your t
 relevant information about what features your theme has, files that would need editing, design
 decisions, colours, etc. You do not need to produce a serious design document or reproduce basic
 details about WordPress theme development, only what is specific to your theme.
+
+Download Beans Starter Theme
+Initial commit to 
+[team05 - theme](https://github.com/cp3402-students/cp3402-2022-1-site-team05/wiki/THEME/_edit)
+
