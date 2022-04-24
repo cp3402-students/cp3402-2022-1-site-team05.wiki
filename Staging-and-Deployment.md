@@ -3,5 +3,6 @@ Amazon Web Services - for staging options
  - provides a link to a live site
  - create passwords to log in
 
-WordPress site develop through xampp
+https://www.cloudways.com/blog/wordpress-github/
+
 
